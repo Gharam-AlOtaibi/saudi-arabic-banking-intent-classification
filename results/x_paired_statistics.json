@@ -1,0 +1,13 @@
+{
+  "n_posts": 95,
+  "bootstrap_draws": 5000,
+  "seed": 42,
+  "baseline_macro_f1_pct": 52.65221878224974,
+  "augmented_macro_f1_pct": 51.281166374045625,
+  "delta_macro_f1_pp": -1.3710524082041098,
+  "ci95_low_pp": -13.253013373278284,
+  "ci95_high_pp": 10.262187492173542,
+  "corrected": 8,
+  "new_errors": 12,
+  "mcnemar_accuracy_p": 0.5034446716308594
+}
